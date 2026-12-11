@@ -1,2 +1,2 @@
 # HUMCOM1_IDA3_PADAPAD
-Theme made for uo
+Theme made for our final project
