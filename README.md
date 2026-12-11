@@ -1,9 +1,9 @@
 # HUMCOM1_IDA3_PADAPAD
-Theme made for our final project
+
 
 Asia Mae N. Padapad
 IDA3
-Abo
+Discover Hungduan
 Pages:
    index
    about
