@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     
-    <script src="script.js" defer></script>
+    <script src="js/script.js" defer></script>
 </head>
 <body>
     <!-- Header and primary navigation -->
@@ -41,15 +41,8 @@
                 <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">
                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
                 </button>
-                <button class="search-btn" id="search-toggle" type="button" aria-label="Open search" aria-controls="site-search" aria-expanded="false">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
-                </button>
             </div>
 
-            <div class="search-panel" id="site-search" role="search" hidden>
-                <label for="site-search-input">Search Explore Hungduan</label>
-                <input id="site-search-input" type="search" placeholder="Search destinations and stories">
-            </div>
         </div>
     </header>
 
@@ -79,22 +72,6 @@
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
                     </a>
                 </div>
-            </div>
-        </section>
-
-        <section class="home-video" aria-labelledby="home-video-title">
-            <div class="container home-video-inner">
-                <div class="home-video-copy">
-                    <p class="eyebrow"><span class="eyebrow-line"></span>See Hungduan</p>
-                    <h2 id="home-video-title">A closer look at the highlands</h2>
-                    <p>Watch the landscapes and living traditions that make Hungduan special.</p>
-                    <a href="pages/gallery.html" class="home-video-link">Explore the gallery <span aria-hidden="true">&rarr;</span></a>
-                </div>
-                <video class="home-video-player" controls preload="metadata" playsinline poster="images/hero.jpg" aria-label="Explore Hungduan video">
-                    <source src="media/video.mp4" type="video/mp4">
-                    Your browser does not support HTML video.
-                    <a href="media/video.mp4">Open the video file</a>
-                </video>
             </div>
         </section>
 

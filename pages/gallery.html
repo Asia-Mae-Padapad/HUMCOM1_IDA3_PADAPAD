@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
-      <script src="../script.js" defer></script>
+      <script src="../js/script.js" defer></script>
 </head>
 <body>
     <header class="site-header">
@@ -39,26 +39,28 @@
                 <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">
                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
                 </button>
-                <button class="search-btn" id="search-toggle" type="button" aria-label="Open search" aria-controls="site-search" aria-expanded="false">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
-                </button>
-            </div>
-            <div class="search-panel" id="site-search" role="search" hidden>
-                <label for="site-search-input">Search Explore Hungduan</label>
-                <input id="site-search-input" type="search" placeholder="Search destinations and stories">
             </div>
         </div>
     </header>
 <h1 class="page-title">PHOTO GALLERY</h1>
 <div class="gallery-grid">
     <figure class="gallery-video-item">
-        <video class="gallery-video" controls autoplay muted loop playsinline preload="auto" aria-label="Explore Hungduan video">
-            <source src="../media/video.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-        </video>
+        <div class="gallery-video-stage">
+            <video class="gallery-video" id="gallery-video-player" controls preload="metadata" playsinline poster="../images/hero.jpg" aria-label="Explore Hungduan video">
+                <source src="../media/video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
         <figcaption>
-            <strong>Explore Hungduan</strong>
-            <span>Experience the landscapes, culture, and destinations of Hungduan.</span>
+            <div class="gallery-video-copy">
+                <strong>Explore Hungduan</strong>
+                <span>Experience the landscapes, culture, and destinations of Hungduan.</span>
+            </div>
+            <div class="gallery-video-actions">
+                <button class="gallery-video-play" id="gallery-video-play" type="button" aria-controls="gallery-video-player" aria-pressed="false">Play video</button>
+                <a class="gallery-video-youtube" href="https://www.youtube.com/watch?v=EEH99-DLHwc" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+            </div>
+            <span class="gallery-video-status" id="gallery-video-status" role="status" aria-live="polite"></span>
         </figcaption>
     </figure>
     <a class="gallery-item" href="../images/page.jpg" aria-label="Open Hungduan photo 1"><img src="../images/page.jpg" alt="Hungduan photo 1"></a>
@@ -78,32 +80,8 @@
     <button class="gallery-lightbox-close" type="button" aria-label="Close image">&times;</button>
     <img id="gallery-lightbox-image" src="" alt="">
 </dialog>
-<script>
-    const galleryLightbox = document.getElementById("gallery-lightbox");
-    const galleryLightboxImage = document.getElementById("gallery-lightbox-image");
-    const galleryCloseButton = galleryLightbox.querySelector(".gallery-lightbox-close");
-
-    document.querySelectorAll(".gallery-item").forEach(function (item) {
-        item.addEventListener("click", function (event) {
-            event.preventDefault();
-            const thumbnail = item.querySelector("img");
-            galleryLightboxImage.src = item.href;
-            galleryLightboxImage.alt = thumbnail.alt;
-            galleryLightbox.showModal();
-        });
-    });
-
-    galleryCloseButton.addEventListener("click", function () {
-        galleryLightbox.close();
-    });
-
-    galleryLightbox.addEventListener("click", function (event) {
-        if (event.target === galleryLightbox) {
-            galleryLightbox.close();
-        }
-    });
-</script>
 </body>
 </html>
+
 
 
