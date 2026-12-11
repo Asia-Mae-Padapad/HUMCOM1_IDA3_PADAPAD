@@ -1,0 +1,168 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Explore Hungduan</title>
+  <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Header and primary navigation -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo" aria-label="Explore Hungduan home">
+                <span class="logo-seal" aria-hidden="true">
+                    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7 25 24 11l17 14M10 27h28M12 32h24M15 37h18" stroke="#d8a31a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M18 25v-5m6 5v-9m6 9v-5" stroke="#fff" stroke-width="2" stroke-linecap="round" />
+                    </svg>
+                </span>
+                <span class="logo-text">Explore<br>Hungduan</span>
+            </a>
+
+            <nav class="main-nav" id="primary-navigation" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="pages/about.html">About</a></li>
+                    <li><a href="pages/destination.html">Destination</a></li>
+                    <li><a href="pages/culture.html">Culture</a></li>
+                    <li><a href="pages/food.html">Food</a></li>
+                    <li><a href="pages/travel-guide.html">Travel Guide</a></li>
+                    <li><a href="pages/gallery.html">Gallery</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
+                </button>
+                <button class="search-btn" id="search-toggle" type="button" aria-label="Open search" aria-controls="site-search" aria-expanded="false">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+                </button>
+            </div>
+
+            <div class="search-panel" id="site-search" role="search" hidden>
+                <label for="site-search-input">Search Explore Hungduan</label>
+                <input id="site-search-input" type="search" placeholder="Search destinations and stories">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero-image">
+                <img class="hero-photo" src="images/hero.jpg" alt="Rice terraces stepping across the Hungduan mountains at sunrise">
+            </div>
+
+            <div class="container hero-inner">
+                <div class="hero-content">
+                    <p class="hero-tags">
+                        <svg class="tag-icon" viewBox="0 0 36 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M18 43V7M18 15c-7 0-10-4-10-8 7 0 10 3 10 8Zm0 8c7 0 10-4 10-8-7 0-10 3-10 8Zm0 8c-7 0-10-4-10-8 7 0 10 3 10 8Zm0 7c7 0 10-4 10-8-7 0-10 3-10 8Z" />
+                        </svg>
+                        <span>Nature</span><span class="sep">/</span>
+                        <span>Culture</span><span class="sep">/</span>
+                        <span>Community</span>
+                    </p>
+                    <h1>Discover<br>Hungduan</h1>
+                    <p class="hero-text">
+                        Immerse yourself in breathtaking rice terraces, rich culture, and warm mountain hospitality. Explore the hidden gems of Hungduan.
+                    </p>
+                    <a href="pages/destination.html" class="btn-primary">
+                        Explore destinations
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-video" aria-labelledby="home-video-title">
+            <div class="container home-video-inner">
+                <div class="home-video-copy">
+                    <p class="eyebrow"><span class="eyebrow-line"></span>See Hungduan</p>
+                    <h2 id="home-video-title">A closer look at the highlands</h2>
+                    <p>Watch the landscapes and living traditions that make Hungduan special.</p>
+                    <a href="pages/gallery.html" class="home-video-link">Explore the gallery <span aria-hidden="true">&rarr;</span></a>
+                </div>
+                <video class="home-video-player" controls preload="metadata" playsinline poster="images/hero.jpg" aria-label="Explore Hungduan video">
+                    <source src="media/video.mp4" type="video/mp4">
+                    Your browser does not support HTML video.
+                    <a href="media/video.mp4">Open the video file</a>
+                </video>
+            </div>
+        </section>
+
+        <!-- Featured destinations -->
+        <section class="featured" id="destinations">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="eyebrow"><span class="eyebrow-line"></span>Featured Destinations</p>
+                        <h2>Top Places to Explore in Hungduan</h2>
+                    </div>
+                    <p class="section-note">
+                        Stunning landscapes. Living traditions.<br>Unforgettable experiences.
+                        <svg class="tag-icon" viewBox="0 0 36 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M18 43V7M18 15c-7 0-10-4-10-8 7 0 10 3 10 8Zm0 8c7 0 10-4 10-8-7 0-10 3-10 8Zm0 8c-7 0-10-4-10-8 7 0 10 3 10 8Zm0 7c7 0 10-4 10-8-7 0-10 3-10 8Z" />
+                        </svg>
+                    </p>
+                </div>
+
+                <div class="card-grid">
+                    <a class="card" href="pages/hapao.html">
+                        <img class="card-image" src="images/hapao-baang.jpg" alt="Green Hapao and Baang rice terraces across a mountain valley">
+                        <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m3 11 9-7 9 7M5 13h14M7 16h10M9 19h6" /></svg></span>
+                        <div class="card-body">
+                            <h3>Hapao &amp; Baang<br>Rice Terraces</h3>
+                            <p>Walk among stone-walled terraces and discover Ifugao farming heritage.</p>
+                        </div>
+                    </a>
+
+                    <a class="card" href="pages/bogyah.html">
+                        <img class="card-image" src="images/bogyah.jpg" alt="Bogyah Hot Spring among the forested hills">
+                        <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 20h14M7 17h10M9 14c-2-2 2-3 0-5m4 5c-2-2 2-3 0-5m4 5c-2-2 2-3 0-5" /></svg></span>
+                        <div class="card-body">
+                            <h3>Bogyah Hot<br>Spring</h3>
+                            <p>Relax in natural waters surrounded by nature's tranquility.</p>
+                        </div>
+                    </a>
+
+                    <a class="card" href="pages/ecovillage.html">
+                        <img class="card-image" src="images/eco-village.jpg" alt="Traditional houses in the Hungduan Eco-Village">
+                        <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m3 11 9-8 9 8M5 10v11h14V10M9 21v-7h6v7" /></svg></span>
+                        <div class="card-body">
+                            <h3>Hungduan<br>Eco-Village</h3>
+                            <p>Experience authentic Ifugao culture and sustainable living.</p>
+                        </div>
+                    </a>
+
+                    <a class="card" href="pages/napulawan.html">
+                        <img class="card-image" src="images/napulawan.jpg" alt="Mount Napulawan summit surrounded by highland forest">
+                        <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m3 19 7-13 4 7 2-3 5 9H3Z" /><path d="M8 19h9" /></svg></span>
+                        <div class="card-body">
+                            <h3>Mount<br>Napulawan</h3>
+                            <p>Hike to new heights and be rewarded with panoramic views.</p>
+                        </div>
+                    </a>
+
+                    <a class="card" href="pages/punnuk.html">
+                        <img class="card-image" src="images/punnuk.jpg" alt="Punnuk Festival participants celebrating in a river">
+                        <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="2" /><circle cx="16" cy="8" r="2" /><path d="M3 19c0-3 2-5 5-5s5 2 5 5m-2-5c1-.7 2-1 3-1 3 0 5 2 5 5" /></svg></span>
+                        <div class="card-body">
+                            <h3>Punnuk<br>Festival</h3>
+                            <p>Celebrate heritage, community and vibrant traditions.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
+
